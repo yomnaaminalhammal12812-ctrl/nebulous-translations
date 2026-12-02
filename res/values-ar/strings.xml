@@ -929,8 +929,8 @@
     <string name="SPECTATE">مشاهدة</string>
     <string name="INVITE">دعوة</string>
     <string name="error_1">القائد ومساعديه هم الوحيدون الذي يُسمح لهم بأرسال رساله للعشيرة !.</string>
-    <string name="Hat">القبعة</string>
-    <string name="Hats">القبعات</string>
+    <string name="Hat">قبعة</string>
+    <string name="Hats">قبعات</string>
     <string name="Pet_Uploads">تحميلات الحيوانات</string>
     <string name="BLOB">الدائرة</string>
     <string name="Clan_Pet_Uploads">تحميلات الحيوانات الأليفة في العشيرة</string>
@@ -947,7 +947,7 @@
     <string name="Years">سنوات</string>
     <string name="Friend_Added_">تم إضافة صديق!</string>
     <string name="_in_a_16x_Split_Game">في لعبة الإنقسام على 16</string>
-    <string name="Rules">قوانين اللعبة</string>
+    <string name="Rules">قواعد اللعبة</string>
     <string name="Nebulous_Rules" translatable="true" tools:ignore="Untranslatable">
 اللعبة\n
 \n
@@ -1081,7 +1081,7 @@
 - العنصرية / النازية / العنف
 - الناس يستخدمون السلاح
 - إشارات فاحشة باليد"</string>
-    <string name="PLAY_ONLINE_">اللعِب أونلاين !</string>
+    <string name="PLAY_ONLINE_">العب أونلاين</string>
     <string name="Absorb_10_000_000_dots">اجمع 10,000,000 نقطة</string>
     <string name="Dot_Deity">آله النقاط</string>
     <string name="Mass_Mastery">السيطرة على الكتلة</string>
@@ -1106,7 +1106,7 @@
     <string name="ENEMY">عدو</string>
     <string name="ALLY">حليف</string>
     <string name="Rename">إعادة التسمية</string>
-    <string name="Set_friendly_name_">حدد اسما لصديقك.</string>
+    <string name="Set_friendly_name_">ضع اسماً لطيفاً</string>
     <string name="Leave_blank_for_none_">اترك فراغا لعدم التغيير.</string>
     <string name="Vote_Kick">طرد اللاعب</string>
     <string name="FONT">نوع الخط</string>
@@ -1132,9 +1132,9 @@
     <string name="BUY_NOW_">اشتري الآن !</string>
     <string name="already_purchased">أنت أو الشخص الذي تشتري هذا من أجله يمتلك هذا بالفعل.</string>
     <string name="Halo_Animations">مؤثرات صورة حافة الدائرة</string>
-    <string name="Trick_Notifications">اشعارات التلميحات</string>
+    <string name="Trick_Notifications">اشعارات الحركات</string>
     <string name="Channel">قناة</string>
-    <string name="Choose_Text_Size">اختار حجم النص</string>
+    <string name="Choose_Text_Size">اختر حجم النص</string>
     <string name="LEVEL_COLOR">لون المستوى</string>
     <string name="INITIATE">عضو جديد</string>
     <string name="x3_Clan_XP_Perm">3× نقاط خبرة العشيرة غير محدود</string>
@@ -1164,7 +1164,7 @@
     <string name="CHRISTMAS">كريسماس</string>
     <string name="Reason">السبب</string>
     <string name="PUBLIC">عـامة</string>
-    <string name="PRIVATE">خـاصة</string>
+    <string name="PRIVATE">خـاص</string>
     <string name="Joined">الأنضمامات</string>
     <string name="Requests">الطلبات</string>
     <string name="Invites">الدعوات</string>
@@ -1323,7 +1323,7 @@ Commands:
 </string>
     <string name="ID_Sort">نوع الهوية</string>
     <string name="Master_Tamer">مُروِّض مُتقن</string>
-    <string name="Get_ALL_Pets_To_Level_100_">أوصل جميع الحيوانات الأليفة إلى مستوى 100</string>
+    <string name="Get_ALL_Pets_To_Level_100_">أجعل جميع الحيوانات الأليفة تصل الى مستوى 100</string>
     <string name="TAMER">مُروِّض</string>
     <string name="Allow_Recombine">السماح بإعادة التجميع</string>
     <string name="Defenders">المُدافِعون</string>
